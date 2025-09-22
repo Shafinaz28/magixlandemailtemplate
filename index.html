@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Magix Real Estate — Bangalore</title>
+    <style>
+        :root {
+            --bg-beige: rgb(232, 220, 192);
+            --brand-brown: rgb(139, 115, 85);
+            --white: #ffffff;
+            --muted: #666666;
+            --card-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+            --radius: 10px;
+            font-family: "Poppins", Arial, sans-serif;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            color: #222;
+            background: #f7f5f2;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 32px auto;
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--brand-brown) 0%, var(--bg-beige) 100%);
+            padding: 28px 20px;
+            text-align: center;
+        }
+
+        .logo-wrap {
+            width: 86px;
+            height: 86px;
+            margin: 0 auto 12px;
+            background: #fff;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 5px solid rgba(139, 115, 85, 0.14);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo-wrap img {
+            width: 58px;
+            height: auto;
+        }
+
+        .brand-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            margin: 0;
+        }
+
+        .brand-sub {
+            color: rgba(255, 255, 255, 0.90);
+            margin-top: 6px;
+            font-size: 13px;
+        }
+
+        /* Content */
+        .content {
+            padding: 26px;
+        }
+
+        .section-heading {
+            text-align: center;
+            color: var(--brand-brown);
+            font-size: 22px;
+            margin: 24px 0 12px;
+            font-weight: 600;
+        }
+
+        .intro {
+            font-size: 15px;
+            color: #222;
+            margin-bottom: 18px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        /* Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 12px;
+        }
+
+        .card-body h4 {
+            margin: 0 0 6px;
+            font-size: 15px;
+            color: #111;
+        }
+
+        .card-body p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* CTA */
+        .cta {
+            margin: 22px 0;
+            padding: 20px;
+            border-radius: 10px;
+            background: linear-gradient(180deg, rgba(139, 115, 85, 0.12), rgba(232, 220, 192, 0.12));
+            text-align: center;
+        }
+
+        .cta h3 {
+            margin: 0 0 8px;
+            color: var(--brand-brown);
+        }
+
+        .cta p {
+            margin: 0 0 14px;
+            color: #4b4b4b;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--brand-brown), #7f664f);
+            color: #fff;
+            padding: 12px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .contact {
+            padding: 18px;
+            text-align: center;
+            background: #faf7f2;
+            border-top: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .contact a {
+            color: var(--brand-brown);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .small {
+            font-size: 13px;
+            color: #666;
+            margin-top: 8px;
+        }
+
+        /* Responsive */
+        @media (max-width:960px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width:600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .content {
+                padding: 16px;
+            }
+
+            .brand-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" role="main">
+
+        <!-- header -->
+        <header class="header" role="banner">
+            <div class="logo-wrap">
+                <img src="https://magixland.in/images/magixland%20logo.jpg" alt="MagixLand logo">
+            </div>
+            <h1 class="brand-title">Magix-Land</h1>
+            <div class="brand-sub">Premium Lands, Houses & Plots Across Bangalore</div>
+        </header>
+
+        <!-- content -->
+        <div class="content">
+
+            <!-- Section Heading -->
+            <h2 class="section-heading">Find Your Dream Home</h2>
+            <p class="intro">
+                Discover your dream property today! Whether you’re looking for luxury apartments, spacious villas,
+                independent houses, or premium residential plots, we have options across Bangalore’s top locations,
+                including Whitefield, Electronic City, HSR Layout, Koramangala, and more.
+            </p>
+
+            <!-- Properties -->
+            <h2 class="section-heading">Featured Properties in Bangalore</h2>
+            <section aria-label="More properties">
+                <div class="grid">
+                    <div class="card">
+                        <img src="https://magixland.in/images/Hosachiguru%20Unnati.png" alt="Villa in Whitefield">
+                        <div class="card-body">
+                            <h4>Villa — Whitefield</h4>
+                            <p>4 BHK • Premium villa • ₹2.5 Cr</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://magixland.in/images/sriram%20107.png" alt="Apartment in BTM Layout">
+                        <div class="card-body">
+                            <h4>Apartment — BTM Layout</h4>
+                            <p>2 BHK • Ready to move • ₹75 Lakhs</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://magixland.in/images/the%20secret%20lake.png" alt="Plot in Yelahanka">
+                        <div class="card-body">
+                            <h4>Plot — Yelahanka</h4>
+                            <p>1500 sq.ft • Near lake • ₹60 Lakhs</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://magixland.in/images/a1.jpg" alt="Commercial Plot">
+                        <div class="card-body">
+                            <h4>Commercial Plot — Sarjapur</h4>
+                            <p>Prime corner plot • 2000 sq.ft • Call for price</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://magixland.in/images/Hosachiguru%20Unnati.png" alt="Luxury Villa">
+                        <div class="card-body">
+                            <h4>Luxury Villa — North Bangalore</h4>
+                            <p>5 BHK • Gated community • ₹3.2 Cr</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://magixland.in/images/sriram%20107.png" alt="Affordable Apartment">
+                        <div class="card-body">
+                            <h4>Affordable Apartment — Kengeri</h4>
+                            <p>1/2 BHK • Near metro • ₹35 Lakhs</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <div class="cta">
+                <h3>Ready to find your property?</h3>
+                <p>Browse all listings or request a personalized tour. Our agents are available to help you today.</p>
+                <a class="btn" href="https://magixland.in/">Browse All Listings</a>
+            </div>
+
+        </div>
+
+        <!-- contact footer -->
+        <div class="contact" role="contentinfo">
+            <div><strong>📞 Call:</strong> <a href="tel:+917996355033">+91 79963 55033</a> &nbsp; | &nbsp;
+                <strong>🌐</strong> <a href="https://magixland.in/">magixland.in</a>
+            </div>
+            <div class="small">© 2024 Magixland. All rights reserved Bangalore.<br><a href="#">Unsubscribe</a></div>
+        </div>
+
+    </div>
+</body>
+
+</html>
